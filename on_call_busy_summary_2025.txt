@@ -1,0 +1,59 @@
+On-Call Used For Busy - 2025 Summary
+====================================
+
+Overall
+-------
+Call-in episodes: 40
+Total on-call busy hours: 190
+Total new patients billed: 441
+Average duration per call-in: 4.75 hours (hours with new PECs)
+Average new patients per call-in: 11.03
+
+Most Often Called In
+--------------------
+AlanAzuelos      5
+JuliaBernard     4
+TanLe            3
+MadisonMeehan    3
+
+Most New Patients Seen While On-Call (Cumulative)
+------------------------------------
+JuliaBernard      53
+AlanAzuelos       43
+TanLe             34
+JonathanSimons    25
+MartaYesgat       24
+MadisonMeehan     24
+
+Call-In Start Times
+-------------------
+12:00  2 episodes
+13:00  1 episode
+14:00  3 episodes
+16:00  9 episodes
+17:00  5 episodes
+18:00  5 episodes
+19:00  5 episodes
+20:00  3 episodes
+21:00  5 episodes
+22:00  2 episodes
+
+Other Interesting Stats
+-----------------------
+Saturday had the most call-ins: 14
+August and September were busiest: 8 episodes each
+OC1 accounted for 21 episodes
+WOC1 accounted for 18 episodes
+OC2 accounted for 1 episode
+
+Biggest Single Episode
+----------------------
+JuliaBernard
+2025-02-08 12:00:00 to 2025-02-08 18:00:00
+30 new patients over 7 hours
+
+Generated Files
+---------------
+on_call_busy_episodes_2025.csv
+on_call_busy_doctor_summary_2025.csv
+on_call_busy_hourly_summary_2025.csv

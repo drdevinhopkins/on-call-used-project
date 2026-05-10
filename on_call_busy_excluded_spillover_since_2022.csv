@@ -1,0 +1,7 @@
+ds,on_call_column,doctor,billing_visits_in_hour,billing_file,exclusion_reason
+2022-04-14 00:00:00,OC1,KamyApkarian,3,18113 Apkarian.csv,isolated one-hour candidate immediately after regular scheduled hour
+2022-05-06 00:00:00,OC1,AlanAzuelos,1,99043 Azuelos.csv,isolated one-hour candidate immediately after regular scheduled hour
+2022-10-15 08:00:00,WOC1,AlexanderHart,1,20140 Hart.csv,isolated one-hour candidate immediately after regular scheduled hour
+2023-05-12 08:00:00,OC2,AlexanderHart,1,20140 Hart.csv,isolated one-hour candidate immediately after regular scheduled hour
+2025-10-23 08:00:00,OC1,AlexanderHart,1,20140 Hart.csv,isolated one-hour candidate immediately after regular scheduled hour
+2026-05-02 00:00:00,OC1,MichaelEngo,2,97013 Engo.csv,isolated one-hour candidate immediately after regular scheduled hour
